@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pandas == 3.1.0
+requests
+joblib == 1.6.0
+pydantic
+scikit-learn == 1.9.1
+xgboost == 3.4.1
